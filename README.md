@@ -1,2 +1,3 @@
 # Disk_Y-netimi
 Sanal disk üzerinde GParted ile bölüm oluşturma ve biçimlendirme işlemlerini uygulayarak disk bölüm şeması elde etme.
+İncelenen konu hakkında varılan çıkarımlardan birisi klavye ve düzen farkları komut girişini etkiler. Canlı ortamda çalışırken - veya İ gibi tuşlar farklı davranır böyle durumlarda alternatif tuşları, kopyala-yapıştırı ya da klavye düzeni ayarını kullanmak vakit kazandırır. Çıkarımın ikincisi ise bölümleme ve doğrulama birlikte yürür. GParted'da bölüm tablosu oluşturup bölümleri sıraya aldıktan sonra Apply All Operations ile diske yazmak gerekir; ardından lsblk -f ve sudo parted /dev/sda print komutlarıyla yapılan değişikliklerin gerçek disk durumunu teyit etmek süreci tamamlar.
